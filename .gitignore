@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+transmissao.csv
+atlas.sqlite*
+private/
+chave_privada.csv
